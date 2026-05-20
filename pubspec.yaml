@@ -1,0 +1,28 @@
+name: praktikum_state_assets
+description: "Proyek Praktikum 5 - State Management & Assets"
+publish_to: 'none'
+
+version: 1.0.0+1
+
+environment:
+  sdk: ^3.11.4
+
+dependencies:
+  flutter:
+    sdk: flutter
+  cupertino_icons: ^1.0.8
+  google_fonts: ^6.2.1
+  flutter_spinkit: ^5.2.0
+  math_expressions: ^2.5.0 
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^6.0.0
+
+flutter:
+  uses-material-design: true
+
+
+  assets:
+    - assets/images/
